@@ -1,5 +1,5 @@
 {
-  "latest_version": "4.2.3",
-  "release_notes": "- Bổ sung kho yêu cầu cần đạt môn Vật lí, Hóa học, Lịch sử, Địa lí THPT.\n- Sửa lỗi.",
-  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.2.3/Setup_Dmix_4.2.3.exe"
+  "latest_version": "4.2.4",
+  "release_notes": "- Bổ sung kho yêu cầu cần đạt 8 môn: Công nghệ, Tin học, Sinh học, Ngữ văn, Vật lí, Hóa học, Lịch sử, Địa lí THPT.\n- Sửa lỗi.",
+  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.2.4/Setup_Dmix_4.2.4.exe"
 }
