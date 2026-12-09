@@ -1,5 +1,5 @@
 {
-  "latest_version": "4.2.4",
-  "release_notes": "- Tính năng AI tạo đề từ ma trận (sử dụng Gemini API người dùng).\n- Sửa lỗi.",
-  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.3.0/Setup_Dmix_4.3.0.exe"
+  "latest_version": "4.3.1",
+  "release_notes": "- Tính năng AI tạo đề từ ma trận (sử dụng Gemini API người dùng).\n- Video hướng dẫn Youtube.",
+  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.3.1/Setup_Dmix_4.3.1.exe"
 }
