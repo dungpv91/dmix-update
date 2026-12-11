@@ -1,5 +1,5 @@
 {
-  "latest_version": "4.3.4",
-  "release_notes": "- Chuyển đổi công thức Toán (LaTeX, Equation, MathType).\n- Tính năng AI tạo đề từ ma trận.\n- Sửa lỗi.",
-  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.3.4/Setup_Dmix_4.3.4.exe"
+  "latest_version": "4.3.5",
+  "release_notes": "- Tối ưu bước tạo ma trận đơn giản hơn.\n- Tạo đề từ ma trận.\n- Sửa lỗi.",
+  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.3.5/Setup_Dmix_4.3.5.exe"
 }
