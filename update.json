@@ -1,5 +1,5 @@
 {
-  "latest_version": "4.3.8",
-  "release_notes": "- Gợi ý tạo ma trận (offline), mô tả câu hỏi (offline/AI). \n- Tạo đề từ ma trận (AI).\n- Sửa lỗi.",
-  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.3.8/Setup_Dmix_4.3.8.exe"
+  "latest_version": "4.3.9",
+  "release_notes": "- Gợi ý tạo ma trận, mô tả câu hỏi. \n- Tạo đề từ ma trận.\n- Sửa lỗi giao diện.",
+  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.3.9/Setup_Dmix_4.3.9.exe"
 }
