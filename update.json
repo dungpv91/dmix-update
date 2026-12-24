@@ -1,5 +1,5 @@
 {
-  "latest_version": "4.3.11",
-  "release_notes": "- Gợi ý tạo ma trận, mô tả câu hỏi. \n- Tạo đề từ ma trận.\n- Cải thiện trải nghiệm người dùng.",
-  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.3.11/Setup_Dmix_4.3.11.exe"
+  "latest_version": "4.3.12",
+  "release_notes": "- Tối ưu kết nối AI khi tạo đề.\n- Sửa một số lỗi.",
+  "download_url": "https://github.com/dungpv91/dmix-update/releases/download/v4.3.12/Setup_Dmix_4.3.12.exe"
 }
